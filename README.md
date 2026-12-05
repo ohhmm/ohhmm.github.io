@@ -1,8 +1,3 @@
----
-title: Sergii Kryvonos
-permalink: /
----
-
 # Sergii Kryvonos
 
 I work on symbolic mathematics, developer tools, and GPU programming. Explore all my [open-source repositories on GitHub](https://github.com/ohhmm?tab=repositories).

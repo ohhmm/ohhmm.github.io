@@ -1,0 +1,68 @@
+---
+layout: null
+title: Sergii Kryvonos
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+</head>
+<body>
+  <main class="shell">
+    <header class="intro">
+      <h1 id="sergii-kryvonos">Sergii Kryvonos</h1>
+      <p>I build open-source software for symbolic mathematics, developer workflows, and GPU programming.</p>
+      <nav aria-label="Portfolio">
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/ohhmm">GitHub profile</a>
+      </nav>
+    </header>
+
+    <section class="projects" aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+
+      <article class="featured" aria-labelledby="openmind">
+        <div>
+          <h3 id="openmind">OpenMind</h3>
+          <p>A C++ framework for symbolic mathematics and deduction. It represents equations as symbolic expressions and provides tools for solving systems of equations.</p>
+          <div class="project-links">
+            <a class="primary" href="https://ohhmm.github.io/openmind/">Project site</a>
+            <a href="https://github.com/ohhmm/openmind">Source and build instructions</a>
+            <a href="https://github.com/ohhmm/openmind/issues">Issues</a>
+          </div>
+        </div>
+        <dl>
+          <dt>Symbolic math</dt>
+          <dd>Model variables and expressions in C++.</dd>
+          <dt>Extrapolation</dt>
+          <dd>Infer relationships from data using symbolic math.</dd>
+          <dt>Goal management</dt>
+          <dd>Track goals and their dependencies asynchronously.</dd>
+        </dl>
+      </article>
+
+      <div id="other-projects" class="project-grid">
+        <article>
+          <h3><a href="https://github.com/ohhmm/progress">Progress</a></h3>
+          <p>A shared Kanban board on Cloudflare Workers. A SQLite-backed Durable Object stores tasks and synchronizes edits across devices.</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/ohhmm/overheat">Overheat</a></h3>
+          <p>A task runner that can pause work when the machine overheats.</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/ohhmm/opencl-opengl-interop">OpenCL–OpenGL interop</a></h3>
+          <p>An example of using OpenCL to compute frames for display with OpenGL.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <a href="https://github.com/ohhmm?tab=repositories">Browse all repositories on GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
