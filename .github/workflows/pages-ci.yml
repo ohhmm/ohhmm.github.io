@@ -1,0 +1,15 @@
+name: Pages CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  homepage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/jekyll-build-pages@v1
+      - name: Verify the homepage
+        run: grep -F 'id="sergii-kryvonos"' _site/index.html

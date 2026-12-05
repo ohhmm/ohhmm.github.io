@@ -1,5 +1,6 @@
 ---
 title: Sergii Kryvonos
+permalink: /
 ---
 
 # Sergii Kryvonos
