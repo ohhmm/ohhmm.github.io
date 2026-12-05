@@ -24,3 +24,7 @@ OpenMind is a C++ framework for symbolic mathematics and deduction. It represent
 - [Progress](https://github.com/ohhmm/progress) is a shared Kanban board on Cloudflare Workers. It stores tasks in a SQLite-backed Durable Object and synchronizes edits across devices.
 - [Overheat](https://github.com/ohhmm/overheat) is a task runner that can pause work when the machine overheats.
 - [OpenCL–OpenGL interop](https://github.com/ohhmm/opencl-opengl-interop) demonstrates using OpenCL to compute frames for display with OpenGL.
+
+## Support my work
+
+[Donate via Stripe](https://donate.stripe.com/28EcMXgGdajt6oHbBk3gk00)
