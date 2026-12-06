@@ -9,7 +9,20 @@ jobs:
   homepage:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
+      - name: Detect Ruby major and minor version
+        id: detect-ruby
+        run: |
+          version=$(ruby -e 'puts RUBY_VERSION.split(".").first(2).join(".")')
+          echo "Detected Ruby $version"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: ${{ steps.detect-ruby.outputs.version }}
+      - name: Verify the local launcher
+        run: |
+          ./jekyll.sh build --destination "$RUNNER_TEMP/local-site"
+          grep -F 'id="sergii-kryvonos"' "$RUNNER_TEMP/local-site/index.html"
       - uses: actions/jekyll-build-pages@v1
       - name: Verify the homepage
         run: grep -F 'id="sergii-kryvonos"' _site/index.html

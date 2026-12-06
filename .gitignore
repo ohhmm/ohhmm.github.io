@@ -1,0 +1,6 @@
+/.bundle/
+/.jekyll-metadata
+/_site/
+.jekyll/Gemfile.lock
+thinking.log
+task.md
